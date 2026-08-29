@@ -17,6 +17,7 @@ listed below.
 | Formula | Description |
 | --- | --- |
 | [`glpending`](https://github.com/valdeirsapara/glpending) | See open issues and merge requests across the GitLab projects you care about. |
+| [`pdf_to_epub`](https://github.com/valdeirsapara/baby-Conversor-de-pdf-to-Epub) | Convert PDF to EPUB with a TUI, keeping images in their original position. |
 
 ## Maintenance
 
