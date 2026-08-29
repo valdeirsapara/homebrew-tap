@@ -6,11 +6,15 @@ Homebrew formulae for my tools.
 
 ```sh
 brew tap valdeirsapara/tap
+brew trust valdeirsapara/tap
 brew install glpending
 ```
 
 Tapping is a one-time step — after it, `brew install <name>` works for anything
-listed below.
+listed below. `brew trust` is one-time too: Homebrew refuses to load formulae
+from a third-party tap (`Refusing to load formula ... from untrusted tap`) until
+you say you trust it. To trust a single formula instead of the whole tap, use
+`brew trust --formula valdeirsapara/tap/<name>`.
 
 ## Formulae
 
